@@ -1,0 +1,4 @@
+project_id = "ovamayvdnwybgeumfbup"
+
+[functions.hdl-chat]
+verify_jwt = false
